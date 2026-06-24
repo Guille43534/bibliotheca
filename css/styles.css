@@ -1,0 +1,239 @@
+:root {
+  --color_fondo: #141010;
+  --color_tarjeta: #1a1412;
+  --color_footer: #0e0c0b;
+  --color_dorado: #d4a96a;
+  --color_dorado_oscuro: #2a1e14;
+  --color_texto: #e8ddd0;
+  --color_texto_secundario: #a89080;
+  --color_texto_gris: #7a6a60;
+  --color_borde: #2a201a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color_fondo);
+  color: var(--color_texto);
+  font-family: Georgia, serif;
+  scroll-behavior: smooth;
+}
+
+.barra_nav {
+  background-color: #1a1412;
+  border-bottom: 1px solid var(--color_borde);
+}
+
+.texto_marca {
+  color: var(--color_dorado);
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.img_logo {
+  height: 36px;
+  mix-blend-mode: lighten;
+}
+
+.link_nav {
+  color: var(--color_texto_secundario) !important;
+  font-size: 14px;
+}
+
+.link_nav:hover {
+  color: var(--color_dorado) !important;
+}
+
+.boton_login {
+  color: var(--color_dorado);
+  border: 1px solid var(--color_dorado);
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  text-decoration: none;
+  background-color: #1a1412;
+}
+
+.boton_login:hover {
+  background-color: var(--color_dorado_oscuro);
+  color: var(--color_dorado);
+}
+
+.boton_menu {
+  border-color: var(--color_borde);
+}
+
+.seccion_hero {
+  background-color: var(--color_fondo);
+  min-height: 100vh;
+  border-bottom: 1px solid var(--color_borde);
+}
+
+.texto_eyebrow {
+  color: var(--color_dorado);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.titulo_hero {
+  color: var(--color_texto);
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.subtitulo_hero {
+  color: var(--color_texto_gris);
+  font-size: 16px;
+  max-width: 520px;
+}
+
+.boton_principal {
+  background-color: var(--color_dorado);
+  color: #1a1412;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.boton_principal:hover {
+  opacity: 0.85;
+  color: #1a1412;
+}
+
+.boton_secundario {
+  background-color: transparent;
+  color: var(--color_texto_secundario);
+  border: 1px solid var(--color_borde);
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.boton_secundario:hover {
+  border-color: var(--color_texto_secundario);
+  color: var(--color_texto_secundario);
+}
+
+.seccion_catalogo {
+  background-color: var(--color_fondo);
+  border-bottom: 1px solid var(--color_borde);
+  padding-top: 80px !important;
+}
+
+.titulo_seccion {
+  color: var(--color_texto);
+  font-size: 32px;
+}
+
+.subtitulo_seccion {
+  color: var(--color_texto_gris);
+  font-size: 15px;
+}
+
+.boton_filtro {
+  background-color: transparent;
+  border: 1px solid var(--color_borde);
+  color: var(--color_texto_secundario);
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.boton_filtro:hover,
+.boton_filtro.active {
+  background-color: var(--color_dorado_oscuro);
+  border-color: var(--color_dorado);
+  color: var(--color_dorado);
+}
+
+.tarjeta_libro {
+  background-color: var(--color_tarjeta);
+  border: 1px solid var(--color_borde);
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.tarjeta_libro:hover {
+  border-color: var(--color_dorado);
+}
+
+.img_portada {
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.etiqueta_tipo {
+  background-color: var(--color_dorado_oscuro);
+  color: var(--color_dorado);
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 1px;
+}
+
+.titulo_libro {
+  color: var(--color_texto);
+  font-size: 14px;
+}
+
+.texto_autor {
+  color: var(--color_texto_gris);
+  font-size: 12px;
+}
+
+.seccion_features {
+  background-color: var(--color_tarjeta);
+  border-bottom: 1px solid var(--color_borde);
+}
+
+.tarjeta_feature {
+  background-color: #000000;
+  border: 1px solid #3a2e28;
+  border-radius: 8px;
+}
+
+.img_icono {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.titulo_feature {
+  color: var(--color_dorado);
+  font-size: 16px;
+}
+
+.texto_feature {
+  color: var(--color_texto_gris);
+  font-size: 13px;
+}
+
+.seccion_footer {
+  background-color: var(--color_footer);
+  border-top: 1px solid var(--color_borde);
+}
+
+.link_footer {
+  color: var(--color_texto_gris);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.link_footer:hover {
+  color: var(--color_dorado);
+}
+
+.texto_copyright {
+  color: #4a3a30;
+  font-size: 12px;
+}

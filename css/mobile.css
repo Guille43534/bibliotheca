@@ -1,0 +1,45 @@
+@media (max-width: 767px) {
+
+  .titulo_hero {
+    font-size: 32px;
+  }
+
+  .seccion_hero {
+    padding: 120px 0 60px;
+  }
+
+  .img_portada {
+    height: 180px;
+  }
+
+  .titulo_seccion {
+    font-size: 24px;
+  }
+
+  .boton_principal,
+  .boton_secundario {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  .seccion_footer .d-flex {
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .titulo_hero {
+    font-size: 26px;
+  }
+
+  .texto_eyebrow {
+    font-size: 10px;
+  }
+
+  .img_portada {
+    height: 150px;
+  }
+
+}

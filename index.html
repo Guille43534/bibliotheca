@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibliotheca - Tu Biblioteca Virtual</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg barra_nav fixed-top px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="assets/logo.PNG" alt="Logo" class="img_logo" />
+        <span class="texto_marca">Bibliotheca</span>
+      </a>
+      <button class="navbar-toggler boton_menu" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+        <ul class="navbar-nav gap-4">
+          <li class="nav-item"><a class="nav-link link_nav" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link link_nav" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link link_nav" href="#generos">Géneros</a></li>
+          <li class="nav-item"><a class="nav-link link_nav" href="#nosotros">Nosotros</a></li>
+        </ul>
+      </div>
+      <a href="#" class="boton_login ms-auto">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="seccion_hero d-flex align-items-center" id="inicio">
+      <div class="container text-center py-5">
+        <p class="texto_eyebrow mb-2">✦ TU BIBLIOTECA DIGITAL ✦</p>
+        <h1 class="titulo_hero fw-bold mb-3">Miles de libros,<br>en un solo lugar</h1>
+        <p class="subtitulo_hero mb-4 mx-auto">Accedé a libros, revistas y audiolibros desde cualquier dispositivo, en cualquier momento.</p>
+        <div class="d-flex justify-content-center gap-3">
+          <a href="#catalogo" class="boton_principal">Explorar catálogo</a>
+          <a href="#nosotros" class="boton_secundario">Saber más</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion_catalogo py-5" id="catalogo">
+      <div class="container">
+        <h2 class="titulo_seccion text-center fw-bold mb-2">Nuestro catálogo</h2>
+        <p class="subtitulo_seccion text-center mb-4">Explorá nuestra colección de libros, revistas y audiolibros</p>
+        <div class="d-flex justify-content-center gap-2 mb-4">
+          <button class="boton_filtro active" onclick="filtrar('todos', this)">Todos</button>
+          <button class="boton_filtro" onclick="filtrar('libro', this)">Libros</button>
+          <button class="boton_filtro" onclick="filtrar('revista', this)">Revistas</button>
+          <button class="boton_filtro" onclick="filtrar('audiolibro', this)">Audiolibros</button>
+        </div>
+        <div class="row g-4" id="contenedor_cards">
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="libro">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro2.jpg" alt="Orgullo y prejuicio" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">LIBRO</span>
+                <h5 class="titulo_libro fw-bold mb-1">Orgullo y prejuicio</h5>
+                <p class="texto_autor mb-0">Jane Austen</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="libro">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro3.webp" alt="El código Da Vinci" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">LIBRO</span>
+                <h5 class="titulo_libro fw-bold mb-1">El código Da Vinci</h5>
+                <p class="texto_autor mb-0">Dan Brown</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="libro">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro4.jpg" alt="It" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">LIBRO</span>
+                <h5 class="titulo_libro fw-bold mb-1">It</h5>
+                <p class="texto_autor mb-0">Stephen King</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="libro">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro5.webp" alt="El alquimista" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">LIBRO</span>
+                <h5 class="titulo_libro fw-bold mb-1">El alquimista</h5>
+                <p class="texto_autor mb-0">Paulo Coelho</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="revista">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro1.jpg" alt="Forbes" class="img_portada w-100" onerror="this.src='assets/libro1.PNG'" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">REVISTA</span>
+                <h5 class="titulo_libro fw-bold mb-1">Forbes</h5>
+                <p class="texto_autor mb-0">Forbes Media</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="revista">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro6.jpg" alt="The Economist" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">REVISTA</span>
+                <h5 class="titulo_libro fw-bold mb-1">The Economist</h5>
+                <p class="texto_autor mb-0">The Economist Group</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="revista">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro7.jpg" alt="Time Magazine" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">REVISTA</span>
+                <h5 class="titulo_libro fw-bold mb-1">Time Magazine</h5>
+                <p class="texto_autor mb-0">Time USA LLC</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 card_item" data-tipo="audiolibro">
+            <div class="tarjeta_libro h-100">
+              <img src="assets/libro8.webp" alt="Atomic Habits" class="img_portada w-100" />
+              <div class="caja_info p-3">
+                <span class="etiqueta_tipo d-inline-block mb-2">AUDIOLIBRO</span>
+                <h5 class="titulo_libro fw-bold mb-1">Atomic Habits</h5>
+                <p class="texto_autor mb-0">James Clear</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion_features py-5" id="nosotros">
+      <div class="container">
+        <h2 class="titulo_seccion text-center fw-bold mb-5">¿Por qué elegirnos?</h2>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-4">
+            <div class="tarjeta_feature text-center p-4 h-100">
+              <img src="assets/icono-multiplataforma.PNG" alt="Multiplataforma" class="img_icono mb-3" />
+              <h5 class="titulo_feature fw-bold mb-2">Multiplataforma</h5>
+              <p class="texto_feature mb-0">Leé desde tu celular, tablet o PC</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="tarjeta_feature text-center p-4 h-100">
+              <img src="assets/icono-sinlimites.PNG" alt="Sin límites" class="img_icono mb-3" />
+              <h5 class="titulo_feature fw-bold mb-2">Sin límites</h5>
+              <p class="texto_feature mb-0">Acceso ilimitado a todo el catálogo</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="tarjeta_feature text-center p-4 h-100">
+              <img src="assets/icono-seguro.PNG" alt="Seguro" class="img_icono mb-3" />
+              <h5 class="titulo_feature fw-bold mb-2">Seguro</h5>
+              <p class="texto_feature mb-0">Tu información siempre protegida</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="seccion_footer py-4">
+    <div class="container-fluid px-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <span class="texto_marca">Bibliotheca</span>
+        <div class="d-flex gap-4">
+          <a href="#" class="link_footer">Privacidad</a>
+          <a href="#" class="link_footer">Contacto</a>
+          <a href="#" class="link_footer">Términos</a>
+        </div>
+        <span class="texto_copyright">© 2025 Bibliotheca</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
